@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors - Warm anime aesthetic */
+  --color-background: #FFF1B5;
+  --color-foreground: #43302E;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #43302E;
+  --color-primary: #43302E;
+  --color-primary-foreground: #FFF1B5;
+  --color-secondary: #C1DBE8;
+  --color-secondary-foreground: #43302E;
+  --color-muted: #C1DBE8;
+  --color-muted-foreground: #5a4744;
+  --color-accent: #C1DBE8;
+  --color-accent-foreground: #43302E;
+  --color-border: #43302E20;
+  --color-input: #43302E15;
+  --color-ring: #43302E;
+  
+  /* Character bubble colors */
+  --color-assistant-bubble: #FFFFFF;
+  --color-user-bubble: #C1DBE8;
+  
+  /* Radius */
+  --radius: 1rem;
+  
+  /* Fonts */
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-input);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Animations */
+@keyframes bounce-soft {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes typing-dot {
+  0%, 60%, 100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-bounce-soft {
+  animation: bounce-soft 2s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+.animate-typing-dot {
+  animation: typing-dot 1.4s ease-in-out infinite;
+}
+
+.animate-typing-dot-delay-1 {
+  animation: typing-dot 1.4s ease-in-out 0.2s infinite;
+}
+
+.animate-typing-dot-delay-2 {
+  animation: typing-dot 1.4s ease-in-out 0.4s infinite;
+}
