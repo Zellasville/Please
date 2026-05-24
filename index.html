@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nevo AI</title>
+
+    <link rel="stylesheet" href="nevo.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <div class="header">
+            <h2>Nevo AI</h2>
+        </div>
+
+        <div id="chatBox" class="chat-box">
+
+            <div class="message ai">
+                مرحباً، أنا Nevo AI 
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                id="userInput"
+                type="text"
+                placeholder="اكتب رسالتك..."
+                onkeydown="if(event.key==='Enter') sendMessage()"
+            >
+
+            <button onclick="sendMessage()">
+                إرسال
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="nevo.js"></script>
+
+</body>
+</html>
